@@ -1,0 +1,6 @@
+linuxpy
+pygame
+numpy
+Pillow
+pytesseract
+pyttsx3
